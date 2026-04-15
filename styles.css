@@ -1,0 +1,63 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FONDO ANIMADO */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(-45deg, #00f7ff, #8a2be2, #ff00ff, #00f7ff);
+    background-size: 400% 400%;
+    animation: fondo 10s ease infinite;
+}
+
+/* ANIMACIÓN DEL FONDO */
+@keyframes fondo {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* CONTENIDO */
+body {
+    flex-direction: column;
+    text-align: center;
+}
+
+/* TITULO */
+h1 {
+    font-size: 3rem;
+    color: #ffffff;
+    text-shadow: 
+        0 0 10px #fff,
+        0 0 20px #00f7ff,
+        0 0 40px #ff00ff;
+    margin-bottom: 20px;
+    animation: aparecer 1.5s ease;
+}
+
+/* TEXTO */
+p {
+    font-size: 1.3rem;
+    color: #00ffcc;
+    text-shadow: 0 0 10px #00ffcc;
+    animation: aparecer 2s ease;
+}
+
+/* ANIMACIÓN DE ENTRADA */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
